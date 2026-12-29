@@ -619,6 +619,8 @@ footer .wrap{
 footer .brand{ font-size: 22px; }
 footer .foot-links{ display: flex; gap: 22px; font-size: 14px; color: var(--text-muted); }
 footer .foot-links a:hover{ color: var(--text); }
+footer .foot-social{ display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; color: var(--text-muted); }
+footer .foot-social a:hover{ color: var(--text); }
 footer .copy{ font-size: 13px; color: var(--text-muted); }
 
 /* ---------- FOCUS ---------- */
