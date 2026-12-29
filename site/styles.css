@@ -619,8 +619,12 @@ footer .wrap{
 footer .brand{ font-size: 22px; }
 footer .foot-links{ display: flex; gap: 22px; font-size: 14px; color: var(--text-muted); }
 footer .foot-links a:hover{ color: var(--text); }
-footer .foot-social{ display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; color: var(--text-muted); }
-footer .foot-social a:hover{ color: var(--text); }
+footer .foot-social{ display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+/* Social icons: Font Awesome Free 6 brands, CC BY 4.0, https://fontawesome.com/license/free */
+footer .foot-social a{ display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--violet), var(--purple), var(--pink), var(--orange)); color: #1c1030; transition: transform .15s ease, filter .15s ease; }
+footer .foot-social a:hover{ transform: translateY(-2px); filter: brightness(1.12); }
+footer .foot-social a:focus-visible{ outline: 2px solid var(--text); outline-offset: 3px; }
+footer .foot-social svg{ width: 18px; height: 18px; fill: currentColor; }
 footer .copy{ font-size: 13px; color: var(--text-muted); }
 
 /* ---------- FOCUS ---------- */
